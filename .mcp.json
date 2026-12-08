@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "open-ephemeris-sky": {
+      "type": "http",
+      "url": "https://mcp.openephemeris.com/sky"
+    }
+  }
+}

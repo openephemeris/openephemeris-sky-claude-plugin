@@ -1,0 +1,29 @@
+{
+  "name": "open-ephemeris-sky",
+  "displayName": "Open Ephemeris Sky",
+  "version": "1.0.0",
+  "description": "Skills that teach Claude to use the Open Ephemeris Sky connector well: sunrise, golden and blue hour, twilight, the Moon, planets, the Milky Way, eclipses and solunar times, always computed from NASA JPL data for the exact place and local time zone.",
+  "author": {
+    "name": "Spirit River Inc",
+    "url": "https://openephemeris.com"
+  },
+  "homepage": "https://openephemeris.com/sky",
+  "repository": "https://github.com/openephemeris/openephemeris-sky-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "astronomy",
+    "sky",
+    "golden-hour",
+    "sunrise",
+    "moon-phase",
+    "milky-way",
+    "eclipse",
+    "astrophotography",
+    "stargazing"
+  ],
+  "privacyPolicyUrl": "https://openephemeris.com/privacy",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://openephemeris.com/docs",
+  "supportUrl": "https://openephemeris.com/support",
+  "termsOfServiceUrl": "https://openephemeris.com/terms"
+}
