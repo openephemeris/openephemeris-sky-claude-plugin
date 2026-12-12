@@ -8,9 +8,11 @@ place and date, in the place's local time zone.
 
 ## What is in the bundle
 
+The plugin connects to the hosted Open Ephemeris Sky server, the same one the Open Ephemeris Sky connector uses.
+You sign in through your browser.
+
 | Piece | What it does |
 |---|---|
-| `.mcp.json` | Connects to the hosted server `https://mcp.openephemeris.com/sky`, the same server as the Open Ephemeris Sky connector. Sign-in is OAuth in the browser. There are no keys to paste. |
 | `skills/choosing-sky-tools` | Which Sky tool answers which question, and how to ask for a whole week or month in one call. |
 | `skills/places-dates-and-timezones` | Turn place names into coordinates with `location_search`, pick the right date for "tonight", and give every time a time zone. |
 | `skills/ground-sky-answers-in-tool-results` | Every time, direction and percentage comes from a tool result, never a rule of thumb. Also says what the connector does not cover (weather, light pollution, astrology). |
@@ -34,13 +36,7 @@ place and date, in the place's local time zone.
 
 The place you ask about (latitude and longitude) is sent to the Open Ephemeris API only to compute the answer, and it
 is not stored. No other services are contacted. The API keeps usage metadata (which tool, when, how many credits).
-Full detail: <https://openephemeris.com/privacy>. Support: support@openephemeris.com.
-
-## Install
-
-Add the plugin from the Claude directory (Customize > Plugins) and connect the Open Ephemeris Sky connector when prompted.
-
-To try it locally in Claude Code, clone this repository and run `claude --plugin-dir ./openephemeris-sky-claude-plugin`.
+Full detail: [openephemeris.com/privacy](https://openephemeris.com/privacy). Support: support@openephemeris.com.
 
 ## Licence
 
